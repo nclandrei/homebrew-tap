@@ -1,8 +1,8 @@
 cask "reaper" do
-  version "20261211.184743"
-  sha256 "6c3d1dc3713b315b149a353954c9e4e07b5ac9aef1c220512ea1f5c1ccffa3bd"
+  version "20261211.190625"
+  sha256 "f2a66b01bc8c9c69192ff66c7762edf4bd3f853f1fc817aa497d849a43526e6d"
 
-  url "https://github.com/nclandrei/reaper/releases/download/v20261211.184743/Reaper.zip"
+  url "https://github.com/nclandrei/reaper/releases/download/v20261211.190625/Reaper.zip"
   name "Reaper"
   desc "macOS menu bar process killer with one-click quit"
   homepage "https://github.com/nclandrei/reaper"
